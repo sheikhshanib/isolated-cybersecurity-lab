@@ -51,7 +51,7 @@ On Ubuntu, I created a test file named `demo.txt` and used a separate account na
 | Mode | Expected access | Observed result |
 | --- | --- | --- |
 | `600` | The owner can read and write. Group members and other users have no file permissions. | The owner read the file, and `cybertest` received `Permission denied`. |
-| `644` | The owner can read and write. Group members and other users can read. | Evidence pending. |
+| `644` | The owner can read and write. Group members and other users can read. | `cybertest` successfully read `demo.txt`. [View test output](evidence/ubuntu-permissions-644.webp) |
 
 [Ubuntu permission test output for mode 600](evidence/ubuntu-permissions-600.webp)
 
