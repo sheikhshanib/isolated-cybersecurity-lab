@@ -49,7 +49,16 @@ On Ubuntu, I created `demo.txt`, changed its permissions with `chmod`, and verif
 
 ## 3. Snapshot recovery
 
-The recovery objective is to record the baseline snapshots for both VMs, restore one clean snapshot, and repeat the IP address, default-route, and ping checks. Documentation of the snapshot name, restore date, and post-restore verification is pending.
+On 5 December 2026, I restored Ubuntu to `Ubuntu - cyberlab baseline`.
+After the restore, `snapshot-test-marker.txt` was absent. Ubuntu's
+`ens33` interface retained `192.168.77.20/24`, and the IPv4 and IPv6
+default-route checks returned no output.
+
+The first ping attempt returned `Destination Host Unreachable`.
+After starting Kali, I repeated the test at 09:02 UTC (14:32 IST).
+Ubuntu received all four replies from `192.168.77.10`, with 0% packet loss.
+
+[Post-restore verification](evidence/ubuntu-post-restore.webp)
 
 ## Limitations and improvements
 
