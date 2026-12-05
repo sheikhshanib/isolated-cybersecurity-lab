@@ -1,4 +1,4 @@
-# # Isolated Cybersecurity Lab and Wireshark Traffic Analysis
+## Isolated Cybersecurity Lab and Wireshark Traffic Analysis
 
 I built a two-VM lab in VMware Workstation using Kali Linux and Ubuntu. I verified connectivity and checked default routes on both guests, captured ICMP traffic in Wireshark, and tested how Linux file permissions affect a separate user account.
 
